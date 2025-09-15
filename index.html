@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PantryPal - Smarter Shopping, Better Meals, Less Waste</title>
+    <meta name="description" content="Take control of your groceries, your nutrition, and your wallet—all in one simple app. Free for students.">
+    <meta property="og:title" content="PantryPal - Student Grocery Management App">
+    <meta property="og:description" content="Save 30% on groceries, reduce food waste by 40%, and save 2 hours weekly with PantryPal.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav__brand">
+                <span class="nav__logo">🥗</span>
+                <span class="nav__name">PantryPal</span>
+            </div>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#features" class="nav__link">Features</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#how-it-works" class="nav__link">How It Works</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#testimonials" class="nav__link">Reviews</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#faq" class="nav__link">FAQ</a>
+                    </li>
+                </ul>
+                <div class="nav__close" id="nav-close">✕</div>
+            </div>
+            <div class="nav__actions">
+                <button class="btn btn--primary nav__cta">Get Started Free</button>
+                <div class="nav__toggle" id="nav-toggle">☰</div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero__bg"></div>
+        <div class="container hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">
+                    PantryPal: <span class="hero__highlight">Smarter Shopping</span>, 
+                    Better Meals, <span class="hero__highlight">Less Waste</span>
+                </h1>
+                <p class="hero__subtitle">
+                    Take control of your groceries, your nutrition, and your wallet—all in one simple app
+                </p>
+                <div class="hero__actions">
+                    <button class="btn btn--primary btn--lg hero__cta">Get Started – It's Free for Students</button>
+                    <a href="#how-it-works" class="btn btn--outline btn--lg">See How It Works</a>
+                </div>
+                <div class="hero__stats">
+                    <div class="hero__stat">
+                        <span class="hero__stat-number">30%</span>
+                        <span class="hero__stat-label">Save on Groceries</span>
+                    </div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-number">40%</span>
+                        <span class="hero__stat-label">Less Food Waste</span>
+                    </div>
+                    <div class="hero__stat">
+                        <span class="hero__stat-number">2hrs</span>
+                        <span class="hero__stat-label">Weekly Time Saved</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero__image">
+                <img src="https://pplx-res.cloudinary.com/image/upload/v1755077857/pplx_project_search_images/45d8559098c353d932fb21f08d921062bb4a150e.png" alt="PantryPal App Interface" class="hero__img">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about__content">
+                <div class="about__text">
+                    <h2 class="section__title">What is PantryPal?</h2>
+                    <p class="about__description">
+                        PantryPal is the ultimate grocery management and meal planning app designed specifically for students. 
+                        Whether you're living in dorms, sharing an apartment, or managing your first independent kitchen, 
+                        PantryPal helps you shop smarter, eat better, and waste less.
+                    </p>
+                    <p class="about__description">
+                        From creating smart grocery lists that sync with your meal plans to tracking your food budget 
+                        and getting timely expiry notifications, PantryPal streamlines every aspect of your food journey. 
+                        Plus, with our community features, you can share recipes, collaborate on meal planning, 
+                        and learn from fellow students.
+                    </p>
+                    <div class="about__highlights">
+                        <div class="about__highlight">
+                            <span class="about__highlight-icon">🎓</span>
+                            <span>Built for Students</span>
+                        </div>
+                        <div class="about__highlight">
+                            <span class="about__highlight-icon">💚</span>
+                            <span>Reduce Food Waste</span>
+                        </div>
+                        <div class="about__highlight">
+                            <span class="about__highlight-icon">💰</span>
+                            <span>Stay on Budget</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about__images">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1756626100/pplx_project_search_images/ebd4c616456d196a31ab98deb8e8f0fc69023.png" alt="Students in kitchen" class="about__img about__img--main">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1757903967/pplx_project_search_images/e05184a1c7320da0d0d4ddd764b359cedf3ade99.png" alt="Zero waste cooking" class="about__img about__img--accent">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section__title text-center">Everything You Need to Master Your Kitchen</h2>
+            <p class="section__subtitle text-center">Six powerful features that transform how you shop, cook, and eat</p>
+            
+            <div class="features__grid">
+                <div class="feature__card" data-aos="fade-up" data-aos-delay="0">
+                    <div class="feature__icon">📝</div>
+                    <h3 class="feature__title">Smart Grocery Lists</h3>
+                    <p class="feature__description">Create, share, and manage lists linked to recipes for stress-free shopping.</p>
+                </div>
+                
+                <div class="feature__card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature__icon">📅</div>
+                    <h3 class="feature__title">Meal Planning Calendar</h3>
+                    <p class="feature__description">Organize weekly meals and sync with grocery needs for everyone in your space.</p>
+                </div>
+                
+                <div class="feature__card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature__icon">💰</div>
+                    <h3 class="feature__title">Budget Tracker</h3>
+                    <p class="feature__description">Monitor expenses and get alerts to stay on budget.</p>
+                </div>
+                
+                <div class="feature__card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature__icon">⏰</div>
+                    <h3 class="feature__title">Food Expiry Notifications</h3>
+                    <p class="feature__description">Cut down waste by tracking expiry dates.</p>
+                </div>
+                
+                <div class="feature__card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature__icon">👥</div>
+                    <h3 class="feature__title">Community Recipes</h3>
+                    <p class="feature__description">Access healthy recipes shared by students and staff.</p>
+                </div>
+                
+                <div class="feature__card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature__icon">🤝</div>
+                    <h3 class="feature__title">Multi-user Collaboration</h3>
+                    <p class="feature__description">Plan together for shared kitchens, roommates, or clubs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section__title text-center">How PantryPal Works</h2>
+            <p class="section__subtitle text-center">Get started in three simple steps</p>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step__number">1</div>
+                    <div class="step__content">
+                        <h3 class="step__title">Plan Your Meals</h3>
+                        <p class="step__description">Use our meal planning calendar to organize your weekly meals. Browse community recipes or add your own favorites.</p>
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1755854574/pplx_project_search_images/d84ff0277fba470c7e60b53155613150ee64e8fb.png" alt="Meal planning calendar" class="step__image">
+                    </div>
+                </div>
+                
+                <div class="step step--reverse">
+                    <div class="step__number">2</div>
+                    <div class="step__content">
+                        <h3 class="step__title">Smart Shopping Lists</h3>
+                        <p class="step__description">Automatically generate grocery lists based on your meal plans. Share lists with roommates and shop together efficiently.</p>
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1757903967/pplx_project_search_images/572e46628839d464cd4c80abe165f9100a2f4d71.png" alt="Sustainable grocery shopping" class="step__image">
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step__number">3</div>
+                    <div class="step__content">
+                        <h3 class="step__title">Track & Save</h3>
+                        <p class="step__description">Monitor your spending, get expiry notifications, and watch your food waste decrease while staying within budget.</p>
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1757903967/pplx_project_search_images/e7aa3423d3e32482199a41cd7ae0be5fff16f72d.png" alt="Meal prep containers" class="step__image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stats -->
+    <section class="impact">
+        <div class="container">
+            <h2 class="section__title text-center">Real Impact for Students</h2>
+            <div class="impact__stats">
+                <div class="impact__stat">
+                    <div class="impact__number" data-target="30">0</div>
+                    <div class="impact__suffix">%</div>
+                    <p class="impact__label">Save on grocery costs by smart planning</p>
+                </div>
+                <div class="impact__stat">
+                    <div class="impact__number" data-target="40">0</div>
+                    <div class="impact__suffix">%</div>
+                    <p class="impact__label">Reduce food waste with expiry tracking</p>
+                </div>
+                <div class="impact__stat">
+                    <div class="impact__number" data-target="2">0</div>
+                    <div class="impact__suffix"> hrs</div>
+                    <p class="impact__label">Save weekly shopping time</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Screenshots -->
+    <section class="screenshots">
+        <div class="container">
+            <h2 class="section__title text-center">See PantryPal in Action</h2>
+            <p class="section__subtitle text-center">Beautiful, intuitive interface designed for busy student life</p>
+            
+            <div class="screenshots__gallery">
+                <div class="screenshot__item">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1755077857/pplx_project_search_images/45d8559098c353d932fb21f08d921062bb4a150e.png" alt="PantryPal App Screenshots" class="screenshot__image">
+                </div>
+                <div class="screenshots__features">
+                    <div class="screenshot__feature">
+                        <div class="screenshot__feature-icon">📱</div>
+                        <div>
+                            <h4>Clean, Modern Interface</h4>
+                            <p>Designed specifically for mobile-first student lifestyle</p>
+                        </div>
+                    </div>
+                    <div class="screenshot__feature">
+                        <div class="screenshot__feature-icon">⚡</div>
+                        <div>
+                            <h4>Lightning Fast</h4>
+                            <p>Quick loading, instant syncing across all your devices</p>
+                        </div>
+                    </div>
+                    <div class="screenshot__feature">
+                        <div class="screenshot__feature-icon">🔄</div>
+                        <div>
+                            <h4>Real-time Collaboration</h4>
+                            <p>Share lists and plans with roommates in real-time</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section__title text-center">What Students Are Saying</h2>
+            <div class="testimonials__carousel">
+                <div class="testimonials__track" id="testimonials-track">
+                    <div class="testimonial__card">
+                        <p class="testimonial__quote">"PantryPal helps me plan my meals and stick to my budget."</p>
+                        <div class="testimonial__author">
+                            <strong>Sarah</strong>
+                            <span>Deakin Student</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial__card">
+                        <p class="testimonial__quote">"Using PantryPal has made meal planning so much easier for me."</p>
+                        <div class="testimonial__author">
+                            <strong>Tal</strong>
+                            <span>International Student</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial__card">
+                        <p class="testimonial__quote">"Thanks to PantryPal, I can manage my meals without overspending."</p>
+                        <div class="testimonial__author">
+                            <strong>Jordan</strong>
+                            <span>Campus Resident</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial__card">
+                        <p class="testimonial__quote">"PantryPal is a lifesaver for managing my meal budget."</p>
+                        <div class="testimonial__author">
+                            <strong>Diego</strong>
+                            <span>Student</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial__card">
+                        <p class="testimonial__quote">"PantryPal saved me money and kept me on track during finals. No more takeaway panic!"</p>
+                        <div class="testimonial__author">
+                            <strong>Sofia</strong>
+                            <span>Deakin University Undergrad</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial__card">
+                        <p class="testimonial__quote">"Our student kitchen became way more organized. Grocery shopping is now a team effort!"</p>
+                        <div class="testimonial__author">
+                            <strong>Harish</strong>
+                            <span>Resident Adviser</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial__card">
+                        <p class="testimonial__quote">"The budget tracker was a lifesaver for my weekly allowance. Two months in, I'm spending less and eating better!"</p>
+                        <div class="testimonial__author">
+                            <strong>Mei Lin</strong>
+                            <span>International Student</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials__controls">
+                    <button class="testimonials__btn testimonials__btn--prev" id="testimonials-prev">←</button>
+                    <button class="testimonials__btn testimonials__btn--next" id="testimonials-next">→</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing">
+        <div class="container">
+            <div class="pricing__content">
+                <h2 class="section__title text-center">Always Free for Students</h2>
+                <p class="pricing__description text-center">
+                    PantryPal is completely free for verified students. Just sign up with your .edu email address 
+                    and start saving money, reducing waste, and eating better today.
+                </p>
+                <div class="pricing__features">
+                    <div class="pricing__feature">✅ All features included</div>
+                    <div class="pricing__feature">✅ Unlimited grocery lists</div>
+                    <div class="pricing__feature">✅ Community recipe access</div>
+                    <div class="pricing__feature">✅ Multi-user collaboration</div>
+                    <div class="pricing__feature">✅ Budget tracking & notifications</div>
+                </div>
+                <div class="pricing__action">
+                    <button class="btn btn--primary btn--lg">Sign Up - It's Free!</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <h2 class="section__title text-center">Frequently Asked Questions</h2>
+            <div class="faq__list">
+                <div class="faq__item">
+                    <button class="faq__question">
+                        <span>Is PantryPal really free for students?</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Yes! PantryPal is completely free for verified students. Just sign up with your .edu email address.</p>
+                    </div>
+                </div>
+                
+                <div class="faq__item">
+                    <button class="faq__question">
+                        <span>Can I share lists with my roommates?</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Absolutely! PantryPal supports multi-user collaboration, perfect for shared kitchens and roommate meal planning.</p>
+                    </div>
+                </div>
+                
+                <div class="faq__item">
+                    <button class="faq__question">
+                        <span>Does it work on both iPhone and Android?</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>PantryPal is available on both iOS and Android platforms, with full feature parity across devices.</p>
+                    </div>
+                </div>
+                
+                <div class="faq__item">
+                    <button class="faq__question">
+                        <span>How does the budget tracking work?</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Simply input your grocery receipts or connect your bank account. PantryPal categorizes expenses and alerts you when approaching budget limits.</p>
+                    </div>
+                </div>
+                
+                <div class="faq__item">
+                    <button class="faq__question">
+                        <span>Can I add my own recipes?</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Yes! You can add personal recipes and share them with the community. Our recipe database grows with user contributions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <span class="footer__logo-icon">🥗</span>
+                        <span class="footer__logo-text">PantryPal</span>
+                    </div>
+                    <p class="footer__description">
+                        Empowering students to eat better, spend less, and waste nothing.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#" target="_blank" class="footer__social-link">📘</a>
+                        <a href="#" target="_blank" class="footer__social-link">📷</a>
+                        <a href="#" target="_blank" class="footer__social-link">🐦</a>
+                        <a href="#" target="_blank" class="footer__social-link">💼</a>
+                    </div>
+                </div>
+                
+                <div class="footer__links">
+                    <div class="footer__section">
+                        <h4 class="footer__section-title">Product</h4>
+                        <ul class="footer__list">
+                            <li><a href="#features">Features</a></li>
+                            <li><a href="#how-it-works">How It Works</a></li>
+                            <li><a href="#pricing">Pricing</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__section">
+                        <h4 class="footer__section-title">Support</h4>
+                        <ul class="footer__list">
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Bug Reports</a></li>
+                            <li><a href="#">Feature Requests</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__section">
+                        <h4 class="footer__section-title">Legal</h4>
+                        <ul class="footer__list">
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2025 PantryPal. All rights reserved.</p>
+                <div class="footer__signup">
+                    <input type="email" placeholder="Enter your .edu email" class="footer__email-input">
+                    <button class="btn btn--primary">Get Started</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
